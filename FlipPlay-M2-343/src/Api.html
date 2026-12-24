@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Vibe Grid: temukan anime & manga sesuai mood-mu di FlipPlay."
+    />
+    <title>The Vibe Grid - FlipPlay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="hero">
+      <img
+        src="./assets/bgvibegrid.png"
+        alt="Latar Belakang vibe grid"
+        class="absolute inset-0 h-full w-full object-cover object-center"
+      />
+      <div class="container">
+        <nav class="nav" aria-label="Navigasi utama">
+          <a href="./index.html" class="logo">Flip<span>Play</span></a>
+          <a href="./index.html" class="nav-link">&larr; Kembali ke Beranda</a>
+        </nav>
+        <div class="hero-body">
+          <h1>The Vibe Grid</h1>
+          <p>
+            Pilih aura-mu hari ini, lalu biarkan FlipPlay menyodorkan anime dan
+            manga yang cocok dengan suasana hatimu.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- UNIFIED SEARCH + AURA -->
+      <section class="controls" aria-label="Pencarian dan aura">
+        <form id="search-form" role="search" class="search-row">
+          <div class="field">
+            <label for="search-input">Cari judul</label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Ketik judul anime/manga..."
+              autocomplete="off"
+            />
+          </div>
+          <div class="field">
+            <label for="type-select">Jenis</label>
+            <select id="type-select">
+              <option value="semua">Semua</option>
+              <option value="Anime">Anime</option>
+              <option value="Manga">Manga</option>
+              <option value="Light Novel">Light Novel</option>
+            </select>
+          </div>
+        </form>
+
+        <p class="aura-title" id="aura-label">Pilih aura:</p>
+        <div
+          id="aura-list"
+          class="aura-list"
+          role="group"
+          aria-labelledby="aura-label"
+        ></div>
+        <p id="aura-desc" class="aura-desc"></p>
+      </section>
+
+      <!-- INFO JUMLAH HASIL -->
+      <p id="result-info" class="result-info" aria-live="polite"></p>
+
+      <!-- LOADING / ERROR / KOSONG -->
+      <div id="status" aria-live="polite"></div>
+
+      <!-- GRID CARD -->
+      <ul id="grid" class="grid"></ul>
+    </main>
+
+    <footer class="footer">
+      <strong>Flip<span>Play</span></strong>
+      <p>
+        Data dari AniList API. &copy; 2026 FlipPlay. Tugas Praktikum Pemrograman
+        Web.
+      </p>
+    </footer>
+
+    <script src="./api.js"></script>
+  </body>
+</html>
