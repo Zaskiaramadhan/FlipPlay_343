@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk - FlipPlay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="./integrasi.css" rel="stylesheet" />
+</head>
+<body class="fp-page">
+  <header class="fp-bar"><a class="fp-logo" href="./index.html">Flip<span>Play</span></a><a class="fp-link" href="./index.html">&larr; Kembali ke Beranda</a></header>
+  <main class="fp-wrap fp-two">
+    <form id="login-form" class="fp-panel" novalidate>
+      <h1>Masuk</h1><p class="form-msg err"></p>
+      <label>Email<input name="email" type="email" autocomplete="username" /><small class="err" data-for="email"></small></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" /><small class="err" data-for="password"></small></label>
+      <button type="submit" class="fp-btn">Masuk</button>
+    </form>
+    <form id="register-form" class="fp-panel" novalidate>
+      <h1>Daftar</h1><p class="form-msg err"></p>
+      <label>Nama<input name="name" autocomplete="name" /><small class="err" data-for="name"></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email" /><small class="err" data-for="email"></small></label>
+      <label>Password (min. 8 karakter)<input name="password" type="password" autocomplete="new-password" /><small class="err" data-for="password"></small></label>
+      <button type="submit" class="fp-btn">Daftar</button>
+    </form>
+  </main>
+  <script src="./config.js"></script>
+  <script src="./flipplay-api.js"></script>
+  <script src="./masuk.js"></script>
+</body>
+</html>

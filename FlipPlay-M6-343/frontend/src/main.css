@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Tema FlipPlay (Tailwind v4: konfigurasi lewat @theme) */
+@theme {
+  --color-ink: #14122b;
+  --color-ink-soft: #221f45;
+  --color-paper: #f6f3ff;
+  --color-volt: #6c4cf1;
+  --color-volt-dark: #5236d4;
+  --color-flip: #ff4d7e;
+  --color-sun: #ffd23f;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); }
+  h1, h2, h3 { font-family: var(--font-display); }
+  :focus-visible { outline: 3px solid var(--color-sun); outline-offset: 3px; }
+}
+
+@layer utilities {
+  .halftone {
+    background-image: radial-gradient(rgb(255 255 255 / .09) 1.5px, transparent 1.5px);
+    background-size: 14px 14px;
+  }
+}

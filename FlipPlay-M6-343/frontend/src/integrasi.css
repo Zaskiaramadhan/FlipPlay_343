@@ -1,0 +1,31 @@
+/* Gaya tambahan integrasi API (Modul 6). Warna mengikuti tema FlipPlay. */
+:root{--ink:#14122b;--paper:#f6f3ff;--volt:#6c4cf1;--flip:#ff4d7e;--sun:#ffd23f;--err:#c62828}
+.fp-page{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.fp-page h1,.fp-page h2{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.fp-bar{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem;background:var(--ink)}
+.fp-logo{font:800 1.5rem "Bricolage Grotesque",sans-serif;color:#fff;text-decoration:none}.fp-logo span{color:var(--sun)}
+.fp-link{color:#fff;text-decoration:none;font-size:.9rem}
+.fp-wrap{max-width:1000px;margin:0 auto;padding:1.5rem}
+.fp-two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.fp-panel{background:#fff;padding:1.2rem;border-radius:1rem;box-shadow:0 2px 10px #14122b1a;margin-bottom:1.2rem}
+.fp-panel label{display:block;margin-bottom:.7rem;font-size:.9rem}.fp-panel label[hidden]{display:none}
+.fp-panel input,.fp-panel select,.fp-filters input,.fp-filters select{width:100%;padding:.55rem .7rem;border:1px solid #c9c2ee;border-radius:.6rem;font:inherit;background:#fff;color:var(--ink)}
+.fp-btn{display:inline-block;background:var(--volt);color:#fff;border:0;border-radius:999px;padding:.55rem 1.1rem;font:700 .85rem "DM Sans",sans-serif;cursor:pointer;text-decoration:none}
+.fp-btn:hover{background:var(--flip)}.fp-btn:disabled{opacity:.5;cursor:wait}
+.fp-auth{display:flex;align-items:center;gap:.6rem}.fp-who{color:#fff;font-size:.85rem}
+.err{color:var(--err);font-size:.82rem}small.err{display:block;min-height:1em}
+.fp-state{text-align:center;color:#555}.fp-state.err{color:var(--err)}
+.fp-toast{position:fixed;top:1rem;left:50%;transform:translateX(-50%);z-index:100;padding:.7rem 1.2rem;border-radius:.8rem;background:#e4f7d0;color:var(--ink);box-shadow:0 4px 16px #0003}
+.fp-toast.err{background:#fde2e2;color:var(--err)}
+.fp-konten{margin-top:4rem}.fp-konten-title{font-size:1.6rem;font-weight:800;margin:0 0 1rem}
+.fp-filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:.6rem;margin-bottom:1.2rem}
+.fp-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.2rem}
+.fp-card{background:var(--paper);border-radius:1.2rem;overflow:hidden;box-shadow:0 2px 8px #14122b1a}
+.fp-card img,.fp-card .fp-ph{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.fp-ph{display:grid;place-items:center;background:var(--sun);font-size:2.5rem;font-weight:800}
+.fp-info{padding:.8rem}.fp-info h4{margin:0 0 .3rem;font-weight:700}.fp-info p{margin:.1rem 0;font-size:.82rem;color:#555}
+.fp-pager{display:flex;justify-content:center;align-items:center;gap:1rem;margin-top:1.4rem}
+#cover-preview{max-width:160px;display:block;margin-bottom:.7rem;border-radius:.6rem}
+.fp-row{display:flex;align-items:center;gap:.8rem;padding:.5rem 0;border-bottom:1px solid #ddd}
+.fp-row img,.fp-row .fp-ph{width:48px;height:64px;object-fit:cover;font-size:1.2rem}.fp-row span{flex:1}
+@media(max-width:640px){.fp-two,.fp-filters{grid-template-columns:1fr}}
